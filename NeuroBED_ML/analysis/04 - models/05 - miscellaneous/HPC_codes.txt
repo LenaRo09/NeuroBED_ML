@@ -1,0 +1,26 @@
+# Variablen
+ORDNER="./result_files_noHPC_PCAcomps"
+START=2500      # 1-basiert
+STOP=2654       # inklusiv
+ZIEL="teilarchiv11.zip"
+
+# Optional: deterministische Sortierung
+export LC_ALL=C
+
+# Prüfen, ob Ordner existiert
+[ -d "$ORDNER" ] || { echo "Ordner nicht gefunden: $ORDNER" >&2; exit 1; }
+
+# Dateien alphabetisch sortieren, Bereich nehmen, zippen
+find "$ORDNER" -maxdepth 1 -type f -print0 \
+  | sort -z \
+  | tr '\0' '\n' \
+  | sed -n "${START},${STOP}p" \
+  | tr '\n' '\0' \
+  | xargs -0 zip -9 "$ZIEL"
+
+
+
+
+sbatch --begin=now --array=0-650 model2.sh
+squeue -u $USER
+cd NeuroBED_ML/analysis/04\ -\ models/model2_combinedModalities/
