@@ -1,0 +1,12 @@
+=== Python Environment ===
+/.conda/envs/NBenv/bin/python
+Python 3.12.10
+===========================
+
+=== Checking Installed Python Packages ===
+sklearn     : 1.5.2
+numpy       : 1.26.4
+scipy       : 1.15.2
+pandas      : 2.2.3
+==========================================
+
