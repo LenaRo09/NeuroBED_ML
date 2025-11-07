@@ -1,0 +1,2 @@
+Result files dir
+Trained models are available from the corresponding author.
