@@ -50,7 +50,7 @@ Each model was evaluated using a **cross-validated SVM/SVR pipeline** with **fol
 
 ---
 
-## 📄 Citation
+## Citation
 
 If you use this repository or its results, please cite:
 
