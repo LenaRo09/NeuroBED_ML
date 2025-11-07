@@ -7,7 +7,7 @@ This repository accompanies the manuscript:
 
 ---
 
-## 📘 Overview
+## Overview
 
 **NeuroBED_ML** provides the full machine-learning framework, analysis outputs, and supplementary materials used in the above study.  
 The project applies a **comprehensive multimodal predictive modeling approach** to examine how brain, behavioral, and peripheral measures jointly characterize binge-type eating disorders — including **bulimia nervosa (BN)** and **binge-eating disorder (BED)**.
@@ -36,15 +36,16 @@ Each model was evaluated using a **cross-validated SVM/SVR pipeline** with **fol
 ---
 
 ## Repository Contents
-NeuroBED_ML/
-├── analysis/ # Model results, summary tables, and figures
-  ├── data/ # Preprocessed feature data 
-  ├── data_exploration/ # Exploration and visualization notebooks
-  ├── data4ML/ # feature data for machine learning
-  ├── models/ # analysis code for all 3 model types
-  ├── plotting/ 
-  ├── utils/ # Helper functions 
-└── README.md # You are here
+```text
+📁 NeuroBED_ML/
+├── analysis/               # Main analysis directory
+│   ├── data/               # Preprocessed feature data
+│   ├── data_exploration/   # Data exploration and visualization notebooks
+│   ├── data4ML/            # Feature data prepared for machine learning
+│   ├── models/             # Analysis code for all model types (classification, regression, multimodal)
+│   ├── plotting/           # Plotting and figure generation scripts
+│   └── utils/              # Helper functions and shared utilities
+└── README.md               # You are here
 
 
 ---
