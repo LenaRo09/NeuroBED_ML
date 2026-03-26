@@ -3,14 +3,14 @@
 This repository accompanies the manuscript:
 
 > **Multimodal Machine Learning Reveals Neurobiological Signatures of Binge-Type Eating Disorders**  
-> *Rommerskirchen, L., Skunde, M., Bendszus, M., Herzog, W., Friederich, H.-C., & Simon, J. J. (2025)*  
+> *Rommerskirchen, L., Skunde, M., Bendszus, M., Herzog, W., Friederich, H.-C., & Simon, J. J. (2026)*  
 
 ---
 
 ## Overview
 
 **NeuroBED_ML** provides the full machine-learning framework, analysis outputs, and supplementary materials used in the above study.  
-The project applies a **comprehensive multimodal predictive modeling approach** to examine how brain, behavioral, and peripheral measures jointly characterize binge-type eating disorders — including **bulimia nervosa (BN)** and **binge-eating disorder (BED)**.
+The project applies a comprehensive multimodal predictive modeling approach to examine how brain, behavioral, and peripheral measures jointly characterize binge-type eating disorders — including **bulimia nervosa (BN)** and **binge-eating disorder (BED)**.
 
 A total of **1,512 machine-learning models** were trained to predict diagnostic contrasts and dimensional symptom domains across multiple data modalities:
 
@@ -54,9 +54,7 @@ Each model was evaluated using a **cross-validated SVM/SVR pipeline** with **fol
 
 If you use this repository or its results, please cite:
 
-> Rommerskirchen, L., Skunde, M., Bendszus, M., Herzog, W., Friederich, H.-C., & Simon, J. J. (2025).  
-> *Multimodal Machine Learning Reveals Neurobiological Signatures of Binge-Type Eating Disorders.*  
-> [Manuscript in preparation]
+.....
 
 ---
 
